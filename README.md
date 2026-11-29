@@ -91,7 +91,7 @@ Struktur di atas menampilkan file utama yang digunakan dalam aplikasi.
 
 ### Prerequisites
 
-- Node.js (versi yang kompatibel dengan Vite)
+- Node.js
 - npm
 - Git
 - Koneksi internet untuk mengakses DummyJSON API
