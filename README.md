@@ -120,26 +120,6 @@ npm install
 npm run dev
 ```
 
-Buka URL lokal yang ditampilkan pada terminal. Project tidak memerlukan file `.env` atau API key.
-
-### Run Lint
-
-```bash
-npm run lint
-```
-
-### Build for Production
-
-```bash
-npm run build
-```
-
-### Preview Production Build
-
-```bash
-npm run preview
-```
-
 ## 7. Application Routes
 
 | Route | Description |
