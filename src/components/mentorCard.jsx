@@ -1,5 +1,7 @@
+import { Link } from "react-router-dom";
+
 function MentorCard({ mentor }) {
-    const { firstName, lastName, image } = mentor;
+    const { id, firstName, lastName, image } = mentor;
 
     return (
         <div className="rounded-xl border border-[#dce2ed] bg-white p-6 text-center transition-all duration-200 hover:-translate-y-1">
@@ -16,6 +18,13 @@ function MentorCard({ mentor }) {
             <p className="text-sm text-[#475467]">
                 Mentor LUMOS
             </p>
+
+            <Link
+                to={`/mentors/${id}`}
+                className="mt-5 block rounded-xl bg-[#3056d3] px-5 py-3 text-sm font-bold text-white transition-all duration-200 hover:bg-[#2047c5]"
+            >
+                Lihat Profil
+            </Link>
         </div>
     );
 }
